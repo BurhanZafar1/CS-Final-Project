@@ -6,7 +6,7 @@ title: Sleep, Exercise, Weight and Blood Sugar
 
 *By Burhan Zafar · CS/Math 215 Final Project · December 2026*
 
-[← Back to home](../) · [Full analysis notebook](https://github.com/BurhanZafar1/cs215/blob/main/final-project/Final_Project_Burhan.ipynb) · [Code and data on GitHub](https://github.com/BurhanZafar1/cs215/tree/main/final-project)
+[← Back to home](../) · [Full analysis notebook](https://github.com/BurhanZafar1/CS-Final-Project/blob/main/final-project/Final_Project_Burhan.ipynb) · [Code and data on GitHub](https://github.com/BurhanZafar1/CS-Final-Project/tree/main/final-project)
 
 ---
 
@@ -131,7 +131,7 @@ What I can say is this: in a large, carefully measured sample of American adults
 5. **Checked them.** Reproduced the CDC's published obesity numbers, and checked the uncertainty calculations against a standard statistics package (R's `survey`).
 6. **Analyzed and charted.** Compared groups, then used logistic regression to compare like with like.
 
-Everything was done in Python with pandas, seaborn and statsmodels. Two techniques were new for this project: **survey weights with design-based error bars** and **logistic regression**. The [full notebook](https://github.com/BurhanZafar1/cs215/blob/main/final-project/Final_Project_Burhan.ipynb) has all the code, the checks, the limitations, and a reflection on the process, including the mistakes in the first version and how they were found. You can also [run it yourself in Colab](https://colab.research.google.com/github/BurhanZafar1/cs215/blob/main/final-project/Final_Project_Burhan.ipynb).
+Everything was done in Python with pandas, seaborn and statsmodels. Two techniques were new for this project: **survey weights with design-based error bars** and **logistic regression**. The [full notebook](https://github.com/BurhanZafar1/CS-Final-Project/blob/main/final-project/Final_Project_Burhan.ipynb) has all the code, the checks, the limitations, and a reflection on the process, including the mistakes in the first version and how they were found. You can also [run it yourself in Colab](https://colab.research.google.com/github/BurhanZafar1/CS-Final-Project/blob/main/final-project/Final_Project_Burhan.ipynb).
 
 ## If I had more time
 
